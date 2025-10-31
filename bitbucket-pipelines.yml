@@ -1,10 +1,3 @@
-#  Template maven-build
-
-#  This template allows you to test and build your Java project with Maven.
-#  The workflow allows running tests, code checkstyle and security scans on the default branch.
-
-# Prerequisites: pom.xml and appropriate project structure should exist in the repository.
-
 image: maven:3.6.3
 
 pipelines:
@@ -17,9 +10,9 @@ pipelines:
           script:
             - mvn clean install
       - step:
-        name: Deploy da aplicação
-        deployment: production
-        script:
+          name: Deploy da aplicação
+          deployment: production
+          script:
           - pipe: microsoft/azure-web-apps-deploy:1.0.0
             variables:
               AZURE_APP_ID: $AZURE_APP_ID
