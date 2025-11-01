@@ -21,5 +21,4 @@ pipelines:
               AZURE_TENANT_ID: $AZURE_TENANT_ID
               AZURE_APP_NAME: $AZURE_APP_NAME
               AZURE_RESOURCE_GROUP: $AZURE_RESOURCE_GROUP
-              #AZURE_APP_NAME: 'example-azure-web-apps-deploy'
-              #ZIP_FILE: 'example-$BITBUCKET_BUILD_NUMBER.zip'
+              ZIP_FILE: $BITBUCKET_REPO_SLUG-$BITBUCKET_BUILD_NUMBER.zip
