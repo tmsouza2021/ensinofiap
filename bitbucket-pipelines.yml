@@ -20,6 +20,6 @@ pipelines:
               AZURE_PASSWORD: $AZURE_PASSWORD
               AZURE_TENANT_ID: $AZURE_TENANT_ID
               AZURE_APP_NAME: estudosfiap
-              #AZURE_RESOURCE_GROUP: 'example-azure-web-apps-deploy'
+              AZURE_RESOURCE_GROUP: 'example-azure-web-apps-deploy'
               #AZURE_APP_NAME: 'example-azure-web-apps-deploy'
               #ZIP_FILE: 'example-$BITBUCKET_BUILD_NUMBER.zip'
