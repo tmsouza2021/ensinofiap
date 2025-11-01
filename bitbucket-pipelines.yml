@@ -8,7 +8,8 @@ pipelines:
           caches:
             - maven
           script:
-            - mvn clean install
+            - mvn -B verify --file pom.xml
+            #- mvn clean install
       - step:
           name: Deploy da aplicação
           deployment: production
