@@ -21,7 +21,7 @@ pipelines:
           name: Deploy da aplicação
           deployment: production
           script:
-            - pipe: atlassian/azure-app-service-deploy:1.2.0
+            - pipe: atlassian/azure-web-apps-deploy:1.1.0
               variables:
                 AZURE_APP_ID: $AZURE_APP_ID
                 AZURE_PASSWORD: $AZURE_PASSWORD
