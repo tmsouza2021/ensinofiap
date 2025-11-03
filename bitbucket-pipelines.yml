@@ -10,6 +10,9 @@ pipelines:
           script:
             - mvn -B verify -DskipTests --file pom.xml
             #- mvn clean install
+            - zip -r $BITBUCKET_REPO_SLUG-$BITBUCKET_BUILD_NUMBER.zip .
+          artifacts:
+            - $BITBUCKET_REPO_SLUG-$BITBUCKET_BUILD_NUMBER.zip 
       - step:
           name: Deploy da aplicação
           deployment: production
