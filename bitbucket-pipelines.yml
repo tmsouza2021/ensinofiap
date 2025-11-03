@@ -4,9 +4,6 @@ pipelines:
   default:
     - parallel:
       - step:
-          name: Instalação de libs.
-          script:
-      - step:
           name: Build da aplicação
           caches:
             - maven
