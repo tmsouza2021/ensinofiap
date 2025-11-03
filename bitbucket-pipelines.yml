@@ -6,14 +6,14 @@ pipelines:
       - step:
           name: Instalação de libs.
           script:
-            - apt-get update
-            - apt-get install -y zip
       - step:
           name: Build da aplicação
           caches:
             - maven
           script:
             - mvn clean install -DskipTests # Builds the project and runs tests
+            - apt-get update
+            - apt-get install -y zip
             - zip -r $BITBUCKET_REPO_SLUG-$BITBUCKET_BUILD_NUMBER.zip .
           artifacts:
             - target/*.jar # Saves the built JAR file as an artifact for later steps
