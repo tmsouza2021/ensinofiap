@@ -9,7 +9,8 @@ pipelines:
             - maven
           script:
             - mvn -B verify -DskipTests --file pom.xml
-            #- mvn clean install
+            - apt-get update
+            - apt-get install -y zip
             - zip -r $BITBUCKET_REPO_SLUG-$BITBUCKET_BUILD_NUMBER.zip .
           artifacts:
             - $BITBUCKET_REPO_SLUG-$BITBUCKET_BUILD_NUMBER.zip 
