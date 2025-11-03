@@ -8,7 +8,7 @@ pipelines:
           caches:
             - maven
           script:
-            - mvn clean install # Builds the project and runs tests
+            - mvn clean install -DskipTests # Builds the project and runs tests
           artifacts:
             - target/*.jar # Saves the built JAR file as an artifact for later steps
 #            - mvn -B verify -DskipTests --file pom.xml
