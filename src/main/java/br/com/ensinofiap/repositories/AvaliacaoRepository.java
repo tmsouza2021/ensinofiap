@@ -37,4 +37,9 @@ public class AvaliacaoRepository implements IAvaliacaoRepository{
 			throw new CursoNaoEncontradoException("Não foi encontrado nenhum curso com o id informado.");
 		}
 	}
+
+	@Override
+	public AvaliacaoDb salvar(AvaliacaoDb avaliacao) {
+		 return avaliacaoJpaRepository.save(avaliacao);
+	}
 }

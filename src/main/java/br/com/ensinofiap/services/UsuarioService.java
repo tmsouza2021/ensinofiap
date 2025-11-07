@@ -1,12 +1,10 @@
 package br.com.ensinofiap.services;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
-import org.springframework.cache.CacheManager;
 import org.springframework.stereotype.Service;
 
 import br.com.ensinofiap.entities.db.UsuarioDb;
@@ -31,8 +29,8 @@ public class UsuarioService implements IUsuarioService, ApplicationRunner {
 	
 	//private final CacheManager cacheManager;
 	
-	private final String CACHE_USUARIOS_POR_PERFIL = "usuarios_por_perfil";
-	private final String CACHE_USUARIO = "usuario";
+	//private final String CACHE_USUARIOS_POR_PERFIL = "usuarios_por_perfil";
+	//private final String CACHE_USUARIO = "usuario";
 
 	public UsuarioService(IUsuarioRepository usuarioRepository, IPerfilService perfilService) {
 		this.usuarioRepository = usuarioRepository;
